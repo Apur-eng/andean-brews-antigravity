@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>South American Coffee | The Art of the Bean</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d47311",
+                        "background-light": "#faf7f2",
+                        "background-dark": "#f2ece4",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }</script>
+    <style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light text-slate-800 min-h-screen">
+<div class="relative flex flex-col w-full overflow-x-hidden">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 w-full border-b border-background-dark bg-background-light/90 backdrop-blur-md px-6 md:px-20 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-8">
+                <a href="index.html" class="flex items-center gap-3 text-primary hover:opacity-80 transition-opacity">
+                    <span class="material-symbols-outlined text-3xl">coffee_maker</span>
+                    <h2 class="text-slate-900 text-xl font-bold tracking-tight">Andean Roast</h2>
+                </a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="hover:text-primary transition-colors text-sm font-medium" href="shop.html">Shop</a>
+                    <a class="hover:text-primary transition-colors text-sm font-medium" href="origins.html">Origins</a>
+                    <a class="hover:text-primary transition-colors text-sm font-medium" href="brewing.html">Brewing</a>
+                    <a class="hover:text-primary transition-colors text-sm font-medium" href="our-story.html">Our Story</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="hidden sm:flex items-center bg-background-dark/50 rounded-lg px-3 py-1.5 border border-transparent focus-within:border-primary/50 transition-all">
+                    <span class="material-symbols-outlined text-slate-500 dark:text-primary/60 text-xl">search</span>
+                    <input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-500" placeholder="Search blends..." type="text"/>
+                </div>
+                <button class="p-2 hover:bg-slate-100 dark:hover:bg-primary/20 rounded-full transition-colors relative">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full"></span>
+                </button>
+                <button class="p-2 hover:bg-slate-100 dark:hover:bg-primary/20 rounded-full transition-colors">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative w-full h-[80vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 to-background-light z-10"></div>
+        <img class="absolute inset-0 w-full h-full object-cover" data-alt="Mist-covered South American coffee plantation mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-bVS8bb-HlXxMv61mEzTvQGO4Mkx8VZdXofOQM1tm6GC3uexXuxhvBAKwukDGgFu1bx702X9QLhXW8kCvUTXe6sTDw4W5UE-cNYKAfEMotlTBQYwHw-ZbWr-dEqNnaQNATDDo_3OQvujYYkfib6twNKDYwBadp5NQRwrPY-YsMbO9MZegEHCk3DHf34NmvaM7Li9a00TwUyZadkl0sge2IsXevC1aIG8BB1zo_xILhmwjGDKqEfFMa6WCZazvyqqFB75eYBl2CeU"/>
+        <div class="relative z-20 text-center px-4 max-w-3xl">
+            <span class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-4">The Art of the Bean</span>
+            <h1 class="text-4xl md:text-7xl font-black text-slate-900 leading-tight mb-6 text-white drop-shadow-lg">Experience the Rich Heritage of the Andes</h1>
+            <p class="text-slate-100 text-lg md:text-2xl font-medium mb-8 max-w-2xl mx-auto drop-shadow-md">Discover our curated selection of premium single-origin beans, harvested by hand in the heart of South America.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="shop.html" class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:bg-primary/90 transition-colors">Explore Blends</a>
+                <a href="our-story.html" class="bg-white/10 backdrop-blur-md text-white border border-white/30 px-8 py-3 rounded-lg font-bold hover:bg-white/20 transition-all">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section (New for Index) -->
+    <section class="max-w-7xl mx-auto px-6 py-20 w-full">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">Curated Perfection</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto">Some of our most loved selections, brought directly from the farm to your cup.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+             <div class="group relative overflow-hidden rounded-xl aspect-[4/5]">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbB3UVQ0flIIlnNw_46kQ-tKys4_T7cj05rpYjbjIh8kHVlxGzCgwigHPcnWDvKku1BOtwC8ojxpbVvTRDxDE8RhNuf6jqPCfDpazmDuwG1H-KSviI7-xCS8KstBbc_UrDtbyuAEi0SCWe341cFZ2nGM182mGi5VTwEnYiYKIz2PQm3hY89EAPC0Q_IH1coFLloE6mk604I1poOqZ_dMmui7vZVVNb9SS3rmGG5bn0sYaSv3GGCxkDoCwEgzjhvHo6ooIdCUwcFRU" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Huila Reserve" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+                    <h3 class="text-2xl font-bold mb-2">Huila Reserve</h3>
+                    <p class="text-sm opacity-90 mb-4">Colombia • Huila Region</p>
+                    <a href="shop.html" class="inline-flex items-center gap-2 text-primary font-bold hover:text-white transition-colors">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+             </div>
+             <div class="group relative overflow-hidden rounded-xl aspect-[4/5] mt-8 md:mt-0">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqhMedSMuw_i7igTLB23lzr0HL0O9I_Rn98JkHHE95QlWkCGHAksFqgHg_iWNA6xBZKkkBpen9_aYMYCKF9hVWWzvxCYmQFcCL5a57E0Ab671kUJk4yEo8QiDX7zgC9eFbFR005U3p9MTZ4lh5AB8ZVicoyQ6nwDo8iYjQs1HaFah0qfF0KB_Gis9cGbAz9TmsRAAgqm52rqqZmy-fkeK-NI7A6svkmiVtWGeeK-p7uvYtKJFPdnDsl1P8SRiEg8wAQcvBp693dl0" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Santos Gold" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+                    <h3 class="text-2xl font-bold mb-2">Santos Gold</h3>
+                    <p class="text-sm opacity-90 mb-4">Brazil • Cerrado Mineiro</p>
+                    <a href="shop.html" class="inline-flex items-center gap-2 text-primary font-bold hover:text-white transition-colors">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+             </div>
+             <div class="group relative overflow-hidden rounded-xl aspect-[4/5] mt-8 md:mt-16">
+                 <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHhrH_nj4AVbcrMwIOJZnOqLSMQN6rPWVP3r_YBvexPZXZIYW7RxKAIPIy7qUF_h1Q5Pi_nvWipNlJUUoQ76-ui5UbDNvRT8DZ8v8R3_g23num7cXFGmRH7IiV6PRbqbbVfctGo8xE0kA8Kt-YR5PaPQD_EVttDQW9RatnoOhoAqTT5H5CzejhTx9HgsnZlHLjl8-9qdDCyQQVrqFxGhv0w3Bz2gG4qpvWSkPoiruVNax03hkYFin3428HsI2UkInQefQ7FCYjLjQ" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Yirgacheffe Bloom" />
+                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+                     <h3 class="text-2xl font-bold mb-2">Yirgacheffe Bloom</h3>
+                     <p class="text-sm opacity-90 mb-4">Ethiopia • Yirgacheffe</p>
+                     <a href="shop.html" class="inline-flex items-center gap-2 text-primary font-bold hover:text-white transition-colors">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                 </div>
+              </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="w-full py-16 px-6 bg-slate-100 dark:bg-primary/5 border-y border-slate-200 dark:border-primary/10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Join the Roast Masters Club</h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-8 max-w-xl mx-auto">Get exclusive access to seasonal micro-lots, brewing tips from award-winning baristas, and 15% off your first order.</p>
+            <form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                <input class="flex-1 rounded-lg bg-white dark:bg-background-dark border-slate-300 dark:border-primary/20 focus:ring-primary focus:border-primary px-4 py-3" placeholder="Your email address" type="email"/>
+                <button class="bg-primary text-background-dark px-8 py-3 rounded-lg font-black hover:scale-105 transition-transform" type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full py-20 px-6 bg-background-light border-t border-background-dark">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-3 text-primary mb-6">
+                    <span class="material-symbols-outlined text-3xl">coffee_maker</span>
+                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Andean Roast</h2>
+                </div>
+                <p class="text-sm text-slate-500 leading-relaxed mb-6">Crafting the bridge between sustainable South American farms and your perfect morning cup. From crop to cup, we honor the bean.</p>
+                <div class="flex gap-4">
+                    <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+                    <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">chat_bubble</span></a>
+                    <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Origins</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary" href="origins.html#colombia">Colombia</a></li>
+                    <li><a class="hover:text-primary" href="origins.html#brazil">Brazil</a></li>
+                    <li><a class="hover:text-primary" href="origins.html#peru">Peru</a></li>
+                    <li><a class="hover:text-primary" href="origins.html#ethiopia">Ethiopia (Special Selection)</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Support</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary" href="brewing.html">Brewing Guides</a></li>
+                    <li><a class="hover:text-primary" href="#">Shipping Policy</a></li>
+                    <li><a class="hover:text-primary" href="#">Subscription Terms</a></li>
+                    <li><a class="hover:text-primary" href="our-story.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Locations</h4>
+                <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-primary mt-0.5">location_on</span>
+                    <p class="text-sm text-slate-500">123 Arabica Way<br/>Roast District, NY 10012</p>
+                </div>
+                <div class="mt-6">
+                    <p class="text-xs text-slate-400">© 2024 Andean Roast Coffee. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

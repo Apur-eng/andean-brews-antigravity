@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Brewing - South American Coffee | The Art of the Bean</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d47311",
+                        "background-light": "#faf7f2",
+                        "background-dark": "#f2ece4",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }</script>
+    <style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-slate-800 min-h-screen">
+    <div class="relative flex flex-col w-full overflow-x-hidden">
+        <!-- Navigation -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-background-dark bg-background-light/90 backdrop-blur-md px-6 md:px-20 py-4">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="flex items-center gap-8">
+                    <a href="index.html"
+                        class="flex items-center gap-3 text-primary hover:opacity-80 transition-opacity">
+                        <span class="material-symbols-outlined text-3xl">coffee_maker</span>
+                        <h2 class="text-slate-900 text-xl font-bold tracking-tight">Andean Roast</h2>
+                    </a>
+                    <nav class="hidden md:flex items-center gap-8">
+                        <a class="hover:text-primary transition-colors text-sm font-medium" href="shop.html">Shop</a>
+                        <a class="hover:text-primary transition-colors text-sm font-medium"
+                            href="origins.html">Origins</a>
+                        <a class="text-primary border-b-2 border-primary text-sm font-medium"
+                            href="brewing.html">Brewing</a>
+                        <a class="hover:text-primary transition-colors text-sm font-medium" href="our-story.html">Our
+                            Story</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div
+                        class="hidden sm:flex items-center bg-background-dark/50 rounded-lg px-3 py-1.5 border border-transparent focus-within:border-primary/50 transition-all">
+                        <span
+                            class="material-symbols-outlined text-slate-500 dark:text-primary/60 text-xl">search</span>
+                        <input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-500"
+                            placeholder="Search blends..." type="text" />
+                    </div>
+                    <!-- ... header icons ... -->
+                    <button
+                        class="p-2 hover:bg-slate-100 dark:hover:bg-primary/20 rounded-full transition-colors relative">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full"></span>
+                    </button>
+                    <button class="p-2 hover:bg-slate-100 dark:hover:bg-primary/20 rounded-full transition-colors">
+                        <span class="material-symbols-outlined">person</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="max-w-4xl mx-auto px-6 py-20 w-full">
+            <div class="text-center mb-16">
+                <span class="material-symbols-outlined text-6xl text-primary/50 mb-6">coffee</span>
+                <h1 class="text-4xl font-bold text-slate-900 mb-6">Brewing Guides</h1>
+                <p class="text-xl text-slate-600 leading-relaxed">
+                    Perfect your cup with our expert brewing methods. Whether you prefer the clarity of a pour-over or
+                    the richness of a French press, we have a guide for you.
+                </p>
+            </div>
+
+            <div class="space-y-12">
+                <div class="bg-white p-8 rounded-xl border border-background-dark shadow-sm">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">filter_alt</span> Pour Over (V60)
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-slate-600 mb-4">Highlights the delicate floral and fruity notes of our
+                                single-origin beans.</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-700">
+                                <li><strong>Ratio:</strong> 1:16 (20g coffee to 320ml water)</li>
+                                <li><strong>Grind:</strong> Medium-Fine</li>
+                                <li><strong>Temp:</strong> 93°C / 200°F</li>
+                                <li><strong>Time:</strong> 2:30 - 3:00 min</li>
+                            </ul>
+                        </div>
+                        <div class="bg-slate-100 rounded-lg h-48 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-4xl text-slate-300">image</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl border border-background-dark shadow-sm">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">local_cafe</span> French Press
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-slate-600 mb-4">Produces a full-bodied cup with rich mouthfeel, perfect for
+                                our darker roasts.</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-700">
+                                <li><strong>Ratio:</strong> 1:15 (30g coffee to 450ml water)</li>
+                                <li><strong>Grind:</strong> Coarse</li>
+                                <li><strong>Temp:</strong> 95°C / 203°F</li>
+                                <li><strong>Time:</strong> 4:00 min</li>
+                            </ul>
+                        </div>
+                        <div class="bg-slate-100 rounded-lg h-48 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-4xl text-slate-300">image</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer ... -->
+        <footer class="w-full py-20 px-6 bg-background-light border-t border-background-dark">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-3 text-primary mb-6">
+                        <span class="material-symbols-outlined text-3xl">coffee_maker</span>
+                        <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Andean Roast
+                        </h2>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">Crafting the bridge between sustainable South
+                        American farms and your perfect morning cup. From crop to cup, we honor the bean.</p>
+                    <div class="flex gap-4">
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">public</span></a>
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">chat_bubble</span></a>
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">alternate_email</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Origins</h4>
+                    <ul class="space-y-4 text-sm text-slate-500">
+                        <li><a class="hover:text-primary" href="origins.html#colombia">Colombia</a></li>
+                        <li><a class="hover:text-primary" href="origins.html#brazil">Brazil</a></li>
+                        <li><a class="hover:text-primary" href="origins.html#peru">Peru</a></li>
+                        <li><a class="hover:text-primary" href="origins.html#ethiopia">Ethiopia (Special Selection)</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Support</h4>
+                    <ul class="space-y-4 text-sm text-slate-500">
+                        <li><a class="hover:text-primary" href="brewing.html">Brewing Guides</a></li>
+                        <li><a class="hover:text-primary" href="#">Shipping Policy</a></li>
+                        <li><a class="hover:text-primary" href="#">Subscription Terms</a></li>
+                        <li><a class="hover:text-primary" href="our-story.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Locations</h4>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary mt-0.5">location_on</span>
+                        <p class="text-sm text-slate-500">123 Arabica Way<br />Roast District, NY 10012</p>
+                    </div>
+                    <div class="mt-6">
+                        <p class="text-xs text-slate-400">© 2024 Andean Roast Coffee. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
